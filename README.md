@@ -1,10 +1,13 @@
 # AMT - Computer Vision App
 
 A PyQt5 desktop application for image classification, built for the computer
-vision module project. It replicates the required design (sidebar buttons,
-model combo box, image info panel, image view, path bar) and adds an
-**ensemble mode** that combines every stored model into one stronger
-prediction (the advanced challenge).
+vision module project, with a **gaming HUD interface**: a neon control-deck
+sidebar, a targeting-style viewport with grid and corner brackets (they turn
+magenta in Canny mode), and a prediction readout with a confidence bar.
+It keeps every required feature (sidebar buttons, model combo box, image
+info panel, image view, path bar) and adds an **ensemble mode** that
+combines every stored model into one stronger prediction (the advanced
+challenge).
 
 ![app screenshot](screenshots/app.png)
 
