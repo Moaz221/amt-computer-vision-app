@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# trained weights stay local (too large for git) - see models/README.md
+models/*.h5
+models/*.keras

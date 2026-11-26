@@ -1,0 +1,29 @@
+{
+  "classes_file": "classes.txt",
+  "models": [
+    {
+      "name": "VGG-19",
+      "file": "vgg19.h5",
+      "input_size": [224, 224],
+      "preprocess": "caffe"
+    },
+    {
+      "name": "InceptionV3",
+      "file": "inceptionv3.h5",
+      "input_size": [299, 299],
+      "preprocess": "tf"
+    },
+    {
+      "name": "AlexNet",
+      "file": "alexnet.h5",
+      "input_size": [227, 227],
+      "preprocess": "caffe"
+    },
+    {
+      "name": "Custom CNN",
+      "file": "custom_cnn.h5",
+      "input_size": [100, 100],
+      "preprocess": "rescale"
+    }
+  ]
+}
